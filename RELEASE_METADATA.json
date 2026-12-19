@@ -1,0 +1,23 @@
+{
+  "repository_name": "deal-review-v1",
+  "github_owner": "ghantaram4",
+  "module": "deal_review",
+  "demo_arguments": [
+    "review"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "8eb2db13f96295ae542f5c17cc7103e511fa91cd",
+  "description": "Sequential offline review of fictional deal terms with exact evidence, deterministic policy checks and local report receipts. No loan approvals.",
+  "topics": [
+    "python",
+    "offline",
+    "workflow",
+    "policy-as-code",
+    "sqlite",
+    "synthetic-data"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 10
+}
